@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Blog | Trúc Linh · Mỏ Vàng Số</title>
+<meta name="description" content="Bài viết chia sẻ của Trúc Linh."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header" id="navbar">
+  <div class="hd">
+    <a href="index.html" class="logo"><b>TL.</b><small>Mỏ Vàng Số</small></a>
+    <nav><ul class="nav-menu" id="navMenu"><li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li><li class="nav-item"><a class="nav-link" href="ve-linh.html">Về Linh</a></li><li class="nav-item"><a class="nav-link" href="khoa-hoc.html">Khóa học</a></li><li class="nav-item"><a class="nav-link" href="shop.html">Shop của Linh</a></li><li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li></ul></nav>
+    <div class="hd-right">
+      <a href="dang-ky.html#khao-sat" class="btn btn-pill btn-sm hd-cta">Đăng ký <span aria-hidden="true">↗</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
+    </div>
+  </div>
+</header>
+<div class="page-hero"><div class="kicker">Blog</div><h1>Góc chia sẻ của <em>Trúc Linh</em></h1><p>Những điều mình học được, viết lại cho bạn đọc từ từ.</p></div>
+<section class="sec tight" id="kien-thuc"><div class="wrap"><div class="posts" id="postGrid"></div></div></section>
+<div class="reader" id="reader" aria-hidden="true"><div class="reader-box" role="dialog" aria-modal="true">
+  <button class="reader-x" id="readerX" aria-label="Đóng">×</button>
+  <div class="pmeta" id="rMeta"></div><h1 id="rTitle"></h1><div id="rCover"></div><div class="rbody" id="rBody"></div>
+  <div class="reader-cta"><span>Muốn đi cùng mình một chặng? Xem khoá học hoặc nhắn mình nhé.</span><a class="btn btn-primary" href="khoa-hoc.html" id="rCta">Xem khoá học</a></div>
+</div></div><footer class="site-foot">
+  <div class="sf-in">
+    <div><b class="brand">Mỏ Vàng Số</b><p>Trúc Linh · đồng hành cùng phụ nữ đi làm, làm mẹ đóng gói kinh nghiệm thành sản phẩm số đầu tiên.</p></div>
+    <div><h4>Trang</h4><a href="index.html">Trang chủ</a><a href="ve-linh.html">Về Linh</a><a href="khoa-hoc.html">Khóa học</a><a href="shop.html">Shop của Linh</a><a href="dang-ky.html">Đăng ký</a><a href="blog.html">Blog</a></div>
+    <div><h4>Liên hệ</h4><a href="mailto:truclinhldxh.96@gmail.com">truclinhldxh.96@gmail.com</a><a href="https://zalo.me/0377972337" target="_blank" rel="noopener">Zalo 0377 972 337</a><a href="https://www.facebook.com/linh.mach.96" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <div class="sf-copy">© 2026 Mỏ Vàng Số. All rights reserved.</div>
+</footer>
+<div class="zfloat"><a href="https://zalo.me/0377972337" target="_blank" rel="noopener" title="Nhắn Zalo với Trúc Linh">Nhắn Zalo</a></div>
+<button class="cb-launch" id="cbLaunch" aria-label="Chat với bé Vàng" title="Chat với bé Vàng">💬</button>
+<div class="cb-box" id="cbBox" role="dialog" aria-label="Bé Vàng · Trợ lý của Linh">
+  <div class="cb-head"><div class="cb-ttl"><b>Bé Vàng · Trợ lý của Linh</b><small>Tự động trả lời cả ngày lẫn đêm</small></div><button class="cb-x" id="cbX" aria-label="Đóng">×</button></div>
+  <div class="cb-msgs" id="cbMsgs"></div>
+  <div class="cb-chips" id="cbChips"></div>
+  <form class="cb-in" id="cbForm"><input id="cbInput" type="text" placeholder="Bạn muốn hỏi gì?" autocomplete="off" maxlength="200"><button type="submit">Gửi</button></form>
+</div>
+
+<script src="main.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>

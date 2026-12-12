@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Đăng ký | Mỏ Vàng Số</title>
+<meta name="description" content="Điền 5 câu hỏi ngắn hoặc nhắn Zalo cho Trúc Linh."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header" id="navbar">
+  <div class="hd">
+    <a href="index.html" class="logo"><b>TL.</b><small>Mỏ Vàng Số</small></a>
+    <nav><ul class="nav-menu" id="navMenu"><li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li><li class="nav-item"><a class="nav-link" href="ve-linh.html">Về Linh</a></li><li class="nav-item"><a class="nav-link" href="khoa-hoc.html">Khóa học</a></li><li class="nav-item"><a class="nav-link" href="shop.html">Shop của Linh</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li></ul></nav>
+    <div class="hd-right">
+      <a href="dang-ky.html#khao-sat" class="btn btn-pill btn-sm hd-cta">Đăng ký <span aria-hidden="true">↗</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
+    </div>
+  </div>
+</header>
+<!-- KHẢO SÁT NHU CẦU -->
+<section class="reg" id="khao-sat">
+  <div style="text-align:center">
+    <div class="kicker">Danh sách chờ</div>
+    <h2 class="t">5 câu hỏi ngắn, để Linh hiểu bạn</h2>
+    <p class="reg-sub">Chỉ mất khoảng 2 phút. Linh đọc từng câu trả lời và nhắn lại cho bạn qua Zalo.</p>
+  </div>
+  <div class="form-box">
+    <form name="khao-sat-nhu-cau" action="/?khaosat=1" method="POST" id="surveyForm" data-netlify="true" netlify-honeypot="bot-field" data-next="?khaosat=1" data-thanks="cam-on.html" data-zap="https://script.google.com/macros/s/AKfycbz63tEEBrtVg5tFFqsMoTRMe0GVHtAJFCE_tKBpIw2N4Wd8wANlyrjzg5Khi68Lgi-I/exec">
+      <input type="hidden" name="form-name" value="khao-sat-nhu-cau"/>
+      <p style="display:none"><label>Không điền ô này: <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
+      <input type="hidden" name="subject" value="📝 Khảo sát nhu cầu mới (danh sách chờ)"/>
+
+      <div class="fgroup">
+        <label>Tên của bạn <span class="req">*</span></label>
+        <input type="text" name="ho_ten" placeholder="Nhập tên của bạn" required/>
+      </div>
+      <div class="fgroup">
+        <label>Số điện thoại / Zalo <span class="req">*</span></label>
+        <input type="tel" name="zalo_sdt" placeholder="VD: 0912 345 678" required/>
+      </div>
+      <div class="fgroup">
+        <label>Email <span class="req">*</span></label>
+        <input type="email" name="email" placeholder="VD: ten@gmail.com" required autocomplete="email"/>
+      </div>
+      <div class="fgroup">
+        <label>1. Điều gì khiến bạn thấy mình đang đánh mất mình nhiều nhất? <span class="req">*</span></label>
+        <div class="radio-stack">
+          <label class="radio-opt">
+            <input type="radio" name="cau1_dang_mat_minh" value="Công việc cuốn hết thời gian" required/>
+            <span>Công việc cuốn hết thời gian</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau1_dang_mat_minh" value="Gia đình, con cái chiếm hết thời gian"/>
+            <span>Gia đình, con cái chiếm hết thời gian</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau1_dang_mat_minh" value="Không còn thời gian cho bản thân"/>
+            <span>Không còn thời gian cho bản thân</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau1_dang_mat_minh" value="Không biết mình giỏi gì nữa"/>
+            <span>Không biết mình giỏi gì nữa</span>
+          </label>
+        </div>
+      </div>
+      <div class="fgroup">
+        <label>2. Bạn đã đi làm bao nhiêu năm? <span class="req">*</span></label>
+        <div class="radio-stack">
+          <label class="radio-opt">
+            <input type="radio" name="cau2_kinh_nghiem" value="Dưới 3 năm" required/>
+            <span>Dưới 3 năm</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau2_kinh_nghiem" value="3 đến 5 năm"/>
+            <span>3 đến 5 năm</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau2_kinh_nghiem" value="5 đến 10 năm"/>
+            <span>5 đến 10 năm</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau2_kinh_nghiem" value="Trên 10 năm"/>
+            <span>Trên 10 năm</span>
+          </label>
+        </div>
+      </div>
+      <div class="fgroup">
+        <label>3. Bạn đã từng nghĩ đến một nguồn thu riêng từ kinh nghiệm của mình chưa? <span class="req">*</span></label>
+        <div class="radio-stack">
+          <label class="radio-opt">
+            <input type="radio" name="cau3_nguon_thu" value="Chưa nghĩ đến" required/>
+            <span>Chưa nghĩ đến</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau3_nguon_thu" value="Có nghĩ, nhưng không biết bắt đầu từ đâu"/>
+            <span>Có nghĩ, nhưng không biết bắt đầu từ đâu</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau3_nguon_thu" value="Đã thử nhưng bỏ dở"/>
+            <span>Đã thử nhưng bỏ dở</span>
+          </label>
+        </div>
+      </div>
+      <div class="fgroup">
+        <label>4. Điều gì cản bạn nhất lúc này? <span class="req">*</span></label>
+        <div class="radio-stack">
+          <label class="radio-opt">
+            <input type="radio" name="cau4_rao_can" value="Không biết chọn kinh nghiệm nào" required/>
+            <span>Không biết chọn kinh nghiệm nào</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau4_rao_can" value="Không có thời gian"/>
+            <span>Không có thời gian</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau4_rao_can" value="Sợ công nghệ"/>
+            <span>Sợ công nghệ</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau4_rao_can" value="Sợ bị người quen đánh giá"/>
+            <span>Sợ bị người quen đánh giá</span>
+          </label>
+          <label class="radio-opt">
+            <input type="radio" name="cau4_rao_can" value="Sợ không ai mua"/>
+            <span>Sợ không ai mua</span>
+          </label>
+        </div>
+      </div>
+      <div class="fgroup">
+        <label>5. Bạn mong muốn điều gì nhất ở một hướng đi riêng của mình? (một câu thôi)</label>
+        <textarea name="cau5_mong_muon" placeholder="Viết ngắn gọn điều bạn mong muốn..."></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Gửi 5 câu trả lời</button>
+      <div class="form-privacy">🔒 Thông tin của bạn chỉ để Linh liên hệ. Chưa phát sinh khoản phí nào ở bước này.</div>
+    </form>
+    <div class="success-box" id="surveyOk">
+      <div style="font-size:2.6rem;margin-bottom:10px">🌿</div>
+      <h3>Linh đã nhận được rồi</h3>
+      <p>Cảm ơn bạn đã dành thời gian trả lời. Linh sẽ nhắn lại cho bạn qua Zalo.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" style="padding-top:20px"><div class="contact-page contact" style="padding-top:30px">
+  <div>
+    <h2>Cùng bắt đầu một điều<br/><em>của riêng bạn.</em></h2>
+    <p class="lead">Chưa sẵn sàng đăng ký? Để lại tên và email, Trúc Linh sẽ gửi thông tin chương trình cho bạn.</p>
+    <form class="hh-form" id="nlForm" name="nhan-thong-tin" action="/?dangky=1" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-next="?dangky=1">
+        <input type="hidden" name="form-name" value="nhan-thong-tin"/>
+        <p style="display:none"><label>Không điền ô này: <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
+        <input type="hidden" name="subject" value="📩 Đăng ký nhận thông tin từ trang chủ Mỏ Vàng Số"/>
+        <input type="text" name="ho_ten" placeholder="Họ và tên của bạn" required/>
+        <input type="email" name="email" placeholder="Email của bạn" required/>
+        <button type="submit" class="btn-submit">NHẬN THÔNG TIN KHOÁ HỌC</button>
+    </form>
+    <div class="nl-ok" id="nlOk"><b>Cảm ơn bạn.</b> Linh đã nhận được và sẽ gửi thông tin cho bạn.</div>
+    <p class="contact-note">🔒 Chưa phát sinh khoản phí nào ở bước này.</p>
+  </div>
+  <div class="c-info">
+    <div class="c-photo" role="img" aria-label="Trúc Linh"></div>
+    <small>Liên hệ trực tiếp</small>
+    <a class="l" href="mailto:truclinhldxh.96@gmail.com">truclinhldxh.96@gmail.com</a>
+    <a class="l" href="https://zalo.me/0377972337" target="_blank" rel="noopener">Zalo 0377 972 337</a>
+    <div class="c-soc"><a class="btn btn-pill btn-sm" href="https://zalo.me/0377972337" target="_blank" rel="noopener">Zalo</a><a class="btn btn-pill btn-sm" href="https://www.facebook.com/linh.mach.96" target="_blank" rel="noopener">Facebook</a><a class="btn btn-pill btn-sm" href="mailto:truclinhldxh.96@gmail.com">Email</a></div>
+  </div>
+</div></section><footer class="site-foot">
+  <div class="sf-in">
+    <div><b class="brand">Mỏ Vàng Số</b><p>Trúc Linh · đồng hành cùng phụ nữ đi làm, làm mẹ đóng gói kinh nghiệm thành sản phẩm số đầu tiên.</p></div>
+    <div><h4>Trang</h4><a href="index.html">Trang chủ</a><a href="ve-linh.html">Về Linh</a><a href="khoa-hoc.html">Khóa học</a><a href="shop.html">Shop của Linh</a><a href="dang-ky.html">Đăng ký</a><a href="blog.html">Blog</a></div>
+    <div><h4>Liên hệ</h4><a href="mailto:truclinhldxh.96@gmail.com">truclinhldxh.96@gmail.com</a><a href="https://zalo.me/0377972337" target="_blank" rel="noopener">Zalo 0377 972 337</a><a href="https://www.facebook.com/linh.mach.96" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <div class="sf-copy">© 2026 Mỏ Vàng Số. All rights reserved.</div>
+</footer>
+<div class="zfloat"><a href="https://zalo.me/0377972337" target="_blank" rel="noopener" title="Nhắn Zalo với Trúc Linh">Nhắn Zalo</a></div>
+<button class="cb-launch" id="cbLaunch" aria-label="Chat với bé Vàng" title="Chat với bé Vàng">💬</button>
+<div class="cb-box" id="cbBox" role="dialog" aria-label="Bé Vàng · Trợ lý của Linh">
+  <div class="cb-head"><div class="cb-ttl"><b>Bé Vàng · Trợ lý của Linh</b><small>Tự động trả lời cả ngày lẫn đêm</small></div><button class="cb-x" id="cbX" aria-label="Đóng">×</button></div>
+  <div class="cb-msgs" id="cbMsgs"></div>
+  <div class="cb-chips" id="cbChips"></div>
+  <form class="cb-in" id="cbForm"><input id="cbInput" type="text" placeholder="Bạn muốn hỏi gì?" autocomplete="off" maxlength="200"><button type="submit">Gửi</button></form>
+</div>
+
+<script src="main.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
