@@ -148,11 +148,13 @@
   <div>
     <h2>Cùng bắt đầu một điều<br/><em>của riêng bạn.</em></h2>
     <p class="lead">Chưa sẵn sàng đăng ký? Để lại tên và email, Trúc Linh sẽ gửi thông tin chương trình cho bạn.</p>
-    <form class="hh-form" id="nlForm" name="nhan-thong-tin" action="/?dangky=1" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-next="?dangky=1">
+    <form class="hh-form" id="nlForm" name="nhan-thong-tin" action="/?dangky=1" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-next="?dangky=1" data-zap="https://script.google.com/macros/s/AKfycbz63tEEBrtVg5tFFqsMoTRMe0GVHtAJFCE_tKBpIw2N4Wd8wANlyrjzg5Khi68Lgi-I/exec">
+        <input type="hidden" name="loai" value="nhanthongtin"/>
         <input type="hidden" name="form-name" value="nhan-thong-tin"/>
         <p style="display:none"><label>Không điền ô này: <input name="bot-field" tabindex="-1" autocomplete="off"/></label></p>
         <input type="hidden" name="subject" value="📩 Đăng ký nhận thông tin từ trang chủ Mỏ Vàng Số"/>
         <input type="text" name="ho_ten" placeholder="Họ và tên của bạn" required/>
+        <input type="tel" name="zalo_sdt" placeholder="Số Zalo của bạn (bắt đầu bằng 0)" required autocomplete="tel"/>
         <input type="email" name="email" placeholder="Email của bạn" required/>
         <button type="submit" class="btn-submit">NHẬN THÔNG TIN KHOÁ HỌC</button>
     </form>
