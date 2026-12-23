@@ -186,7 +186,7 @@ document.querySelectorAll('form[name]').forEach(f => {
 /* ===== SHOP: giỏ hàng ===== */
 (function(){
   var g=document.getElementById('hmGrid'); if(!g) return;
-  var API='https://vps.truclinhmovangso.com/gui/don', KEY='mvs_cart', cart={};
+  var API=window.MVS_ZAP||'', KEY='mvs_cart', cart={};
   var $=function(i){return document.getElementById(i)};
   var P={}; g.querySelectorAll('.hm-card').forEach(function(c){P[c.dataset.id]={name:c.dataset.name,price:+c.dataset.price}});
   try{var s=JSON.parse(localStorage.getItem(KEY)||'{}'); for(var k in s){ if(P[k]&&s[k]>0) cart[k]=Math.min(20,+s[k]) }}catch(e){}
@@ -234,7 +234,8 @@ document.querySelectorAll('form[name]').forEach(f => {
     if(d.dia_chi.length<10){ err.textContent='Bạn ghi địa chỉ đầy đủ giúp mình nhé (số nhà, đường, phường/xã, quận/huyện, tỉnh/thành).'; f.dia_chi.focus(); return }
     var b=$('orderGo'), t=b.textContent; b.disabled=true; b.textContent='Đang gửi…';
     var ctl=new AbortController(), to=setTimeout(function(){ctl.abort()},20000);
-    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d),signal:ctl.signal})
+    var body=new URLSearchParams({loai:'donhandmade',ho_ten:d.ho_ten,sdt:d.sdt,dia_chi:d.dia_chi,ghi_chu:d.ghi_chu,trang_web:d.trang_web,items:items.map(function(i){return i.id+':'+i.qty}).join(',')});
+    fetch(API,{method:'POST',body:body,signal:ctl.signal})
       .then(function(r){return r.json().catch(function(){return {ok:false}}).then(function(j){return {s:r.status,j:j}})})
       .then(function(x){
         clearTimeout(to); b.disabled=false; b.textContent=t;
